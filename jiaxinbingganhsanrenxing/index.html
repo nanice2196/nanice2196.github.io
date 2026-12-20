@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夹心饼干h三人行_夹心饼干h三人行广播电台_三人行节目</title>
+<meta name="description" content="夹心饼干h三人行是三位主持人共同打造的谈话音频节目，聊职场、情绪、生活与城市节奏，提供节目单、往期精选、听众互动与线下录制信息。">
+<meta name="keywords" content="夹心饼干h三人行,夹心饼干h三人行广播电台,三人行节目,谈话播客">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="夹心饼干h三人行_夹心饼干h三人行广播电台_三人行节目">
+<meta property="og:description" content="夹心饼干h三人行：三位主持人共同打造的谈话音频节目，聊职场、情绪、生活与城市节奏。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "夹心饼干h三人行",
+  "alternateName": "夹心饼干h三人行广播电台",
+  "description": "由三位主持人共同运营的中文谈话音频节目，围绕职场、情绪、生活方式展开轻松而有洞察的三人对话。",
+  "url": "https://example.com/",
+  "foundingDate": "2021-06-18",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://example.com/podcast"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "听众服务",
+    "email": "hello@example.com",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8c;
+  --accent:#e8873b;
+  --accent-soft:#fbe6d2;
+  --ink:#16262c;
+  --ink-2:#3d5460;
+  --paper:#f4f8f8;
+  --card:#ffffff;
+  --line:#d6e3e5;
+  --ok:#2e8b62;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(22,38,44,.10);
+  --shadow-sm:0 4px 12px rgba(22,38,44,.07);
+  --fs-base:1rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  font-size:var(--fs-base);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:0}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  color:var(--brand);font-size:.85rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--accent-soft)}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123a47 0%,#1f4e5f 45%,#2f7d8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,135,59,.38),transparent 46%),
+    radial-gradient(circle at 12% 84%,rgba(255,255,255,.14),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.2rem 0 3.6rem}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.3);padding:.25rem .8rem;border-radius:999px;
+  font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.24;margin:.9rem 0 .8rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffcf9e}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.9);max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,135,59,.35)}
+.btn-primary:hover{background:#f39a51;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:#fff;color:var(--brand)}
+.btn-line{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:5px solid rgba(255,255,255,.16);transform:rotate(-1.4deg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div span{display:block;font-size:1.55rem;font-weight:800;line-height:1.2}
+.hero-stats div small{font-size:.78rem;color:rgba(255,255,255,.78)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .eyebrow{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 .35rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.32;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.about-copy p{margin:0 0 1rem;color:var(--ink-2)}
+.about-copy strong{color:var(--ink)}
+.quote{
+  border-left:4px solid var(--accent);background:var(--card);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;color:var(--ink-2);font-size:.95rem;box-shadow:var(--shadow-sm);margin:1.2rem 0 0;
+}
+.about-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-photo img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.about-photo figcaption{background:var(--card);padding:.65rem .9rem;font-size:.82rem;color:var(--ink-2)}
+
+/* hosts */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.person:hover,.person:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.person img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.person-body{padding:1rem 1.1rem 1.2rem}
+.person-body h3{margin:0 0 .2rem;font-size:1.08rem;color:var(--brand)}
+.person-role{font-size:.8rem;color:var(--accent);font-weight:700;margin:0 0 .55rem}
+.person-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* episodes filter */
+.toolbar{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-bottom:1.3rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.4rem .8rem;flex:1 1 240px}
+.search-box input{border:0;outline:0;font-size:.94rem;flex:1;font-family:inherit;color:var(--ink);background:transparent;min-width:0}
+.search-box input::placeholder{color:#93a7ae}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.episode-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.episode{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.episode:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.episode-img{position:relative;overflow:hidden}
+.episode-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.episode:hover .episode-img img{transform:scale(1.05)}
+.ep-badge{position:absolute;left:.7rem;top:.7rem;background:rgba(23,58,70,.86);color:#fff;font-size:.72rem;padding:.18rem .6rem;border-radius:999px}
+.episode-body{padding:.95rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.episode-body h3{margin:0;font-size:1rem;line-height:1.5;color:var(--ink)}
+.episode-meta{font-size:.76rem;color:#6b8290;display:flex;gap:.6rem;flex-wrap:wrap}
+.episode-body p{margin:0;font-size:.87rem;color:var(--ink-2);flex:1}
+.episode-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.32rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;display:inline-flex;gap:.32rem;align-items:center;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f9fa}
+.mini-btn.liked{border-color:#e8873b;color:#c96b1f;background:#fdefe2}
+.mini-btn.saved{border-color:var(--ok);color:var(--ok);background:#eaf6ef}
+.empty-state{
+  display:none;padding:2rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-state.show{display:block}
+
+/* schedule */
+.schedule-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.slot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.slot{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;display:grid;grid-template-columns:88px 1fr;gap:1rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.slot:hover{border-color:var(--brand-2);box-shadow:var(--shadow-sm);transform:translateX(3px)}
+.slot time{font-weight:800;color:var(--brand);font-size:.95rem}
+.slot small{display:block;color:#7d939c;font-weight:500;font-size:.75rem}
+.slot h3{margin:0 0 .15rem;font-size:.96rem}
+.slot p{margin:0;font-size:.85rem;color:var(--ink-2)}
+.side-note{background:linear-gradient(160deg,#1f4e5f,#2f7d8c);color:#fff;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.side-note h3{margin:0 0 .6rem;font-size:1.1rem}
+.side-note p{font-size:.9rem;color:rgba(255,255,255,.9);margin:0 0 .9rem}
+.side-note ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:rgba(255,255,255,.9)}
+.side-note li{margin-bottom:.35rem}
+
+/* audience / faq */
+.faq-layout{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.faq-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  padding:.9rem 1.1rem;font-size:.95rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f9fa}
+.faq-q span.plus{color:var(--accent);font-size:1.1rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q span.plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.89rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+.review-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;margin-bottom:.9rem}
+.review-card p{margin:0 0 .5rem;font-size:.9rem;color:var(--ink-2)}
+.review-card footer{font-size:.8rem;color:#6b8290}
+
+/* cta / contact */
+.subscribe{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;box-shadow:var(--shadow-sm);
+}
+.subscribe h2{margin:0 0 .6rem;color:var(--brand);font-size:1.5rem}
+.subscribe p{margin:0;color:var(--ink-2);font-size:.94rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 200px;padding:.72rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-family:inherit;font-size:.94rem;min-width:0;background:#fbfdfd;color:var(--ink);
+}
+.form-row input:focus{border-color:var(--brand-2);outline:0;box-shadow:0 0 0 3px rgba(47,125,140,.16)}
+.form-msg{font-size:.84rem;color:var(--ok);margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#12262d;color:#cddde1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a8bfc5}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.42rem}
+.site-footer a{color:#a8bfc5}
+.site-footer a:hover{color:#ffcf9e}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8ba6ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#16262c;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);border-color:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:3rem 0}
+  .hero-figure{transform:none;max-width:560px}
+  .about-grid,.schedule-layout,.faq-layout{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{width:100%;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  .site-nav a{padding:.6rem .8rem;background:#fff;border:1px solid var(--line)}
+  .hero h1{font-size:1.65rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div span{font-size:1.25rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .slot{grid-template-columns:1fr;gap:.35rem}
+  .subscribe{padding:1.4rem}
+}
+@media (max-width:420px){
+  .header-bar{gap:.5rem}
+  .logo{font-size:.96rem}
+  .btn{padding:.62rem 1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="夹心饼干h三人行 首页">
+      <span class="logo-mark" aria-hidden="true">h3</span>
+      <span>夹心饼干h三人行<small>三人谈话音频节目</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">节目介绍</a></li>
+        <li><a href="#hosts">三位主持人</a></li>
+        <li><a href="#episodes">往期精选</a></li>
+        <li><a href="#schedule">播出时间</a></li>
+        <li><a href="#faq">听众问答</a></li>
+        <li><a href="#contact">收听订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">2026 冬季全新档期</span>
+        <h1 id="heroTitle"><em>夹心饼干h三人行</em>：把三种立场，夹进同一段声音里</h1>
+        <p>夹心饼干h三人行是一档由三位主持人共同主持的中文谈话节目。录制现场没有脚本化的人设，只有真实的分歧、犹豫和相互补充。我们用三分之一时间的坦白、三分之一的追问和三分之一的沉默，陪你把一周里说不出口的事，说过一遍。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">查看往期精选</a>
+          <a class="btn btn-ghost" href="#schedule">本周播出时间</a>
+        </div>
+        <div class="hero-stats">
+          <div><span>268</span><small>期已上线节目</small></div>
+          <div><span>3</span><small>位常驻主持人</small></div>
+          <div><span>每周三</span><small>双平台同步更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=70" alt="夹心饼干h三人行录制现场，三位主持人围坐在麦克风前录制谈话音频" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy">
+          <div class="section-head">
+            <p class="eyebrow">About the show</p>
+            <h2 id="aboutTitle">夹心饼干h三人行是什么</h2>
+            <p>一档以三人对谈为核心形式的谈话播客，每周更新两次，覆盖职场协作、情绪管理、城市生活方式与日常消费选择。</p>
+          </div>
+          <p>夹心饼干h三人行诞生于 2021 年的一个夏夜，最初只是三个人在录音棚里把彼此一周的困惑说给麦克风听。第 26 期之后，节目开始固定为“三人行”的形式——因为大家发现，两个人的对话容易走向共识，而三个人的对话会不断产生第三种视角。这个结构保留至今：一位主持负责提问，一位负责反驳，还有一位负责把跑题的线索重新接回来。</p>
+          <p>节目名称里的“夹心饼干”并非随口取的名字。三层结构、两种咬痕、一口下去先脆后甜，这是我们对谈话节奏的想象：观点之间需要有一层缓冲，才能说得诚实又不伤人。每一期节目大约 45 分钟，其中约有 8 分钟留给听众提问的语音留言，所以我们常说，夹心饼干h三人行其实是一场三方对谈——主持人两位之外的第三位，一直是听众。</p>
+          <p>内容上，我们刻意避开两类话题：一类是追求情绪引爆的争议裁判，一类是没有落地路径的宏大鸡汤。我们更愿意聊那些真正卡在生活中间的问题，例如跨部门沟通里那句“这不是我的活”该怎么接、一个人加班到夜里十一点该不该接受同事的顺路邀约、租房与买房的取舍标准如何随年龄改变、以及怎么在不失礼的前提下拒绝一次临时会议。这些细节构成了夹心饼干h三人行的主要内容厚度。</p>
+          <div class="quote">
+            “好对话不是把三个人变成一个人，而是让三个人都愿意多说一句。”——节目组写在录制间墙上的第一句话。
+          </div>
+        </div>
+        <figure class="about-photo">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="夹心饼干h三人行的录音棚调音台与监听耳机，节目录制前的设备准备" width="700" height="933" loading="lazy">
+          <figcaption>每周更新前，节目组会在调音台前完成一次全流程试听。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="hosts" aria-labelledby="hostsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The three</p>
+        <h2 id="hostsTitle">三位主持人，三种说话方式</h2>
+        <p>夹心饼干h三人行的节目气质由三人的差异构成：先问清楚，再反驳，最后给出可以试着做的小动作。</p>
+      </div>
+      <div class="card-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=480&q=70" alt="主持人林见山，夹心饼干h三人行提问担当，负责梳理话题脉络" width="480" height="480" loading="lazy">
+          <div class="person-body">
+            <h3>林见山</h3>
+            <p class="person-role">提问担当 · 第 1 位入座</p>
+            <p>前媒体记者，习惯在别人讲完之前先问“你说的这个‘应该’是谁定的”。在夹心饼干h三人行里负责开场和收束，擅长把散落的日常困惑归纳成三个可以讨论的问题。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=480&q=70" alt="主持人苏苑，夹心饼干h三人行反驳担当，擅长给出不同立场" width="480" height="480" loading="lazy">
+          <div class="person-body">
+            <h3>苏苑</h3>
+            <p class="person-role">反驳担当 · 第 2 位入座</p>
+            <p>组织行为研究者，爱把话题往反方向推一步。她认为一个观点只有被认真反对过才值得采纳，因此在三人行节目里经常承担“唱反调”的角色，但事后一定会解释自己的完整推理。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=480&q=70" alt="主持人何知白，夹心饼干h三人行接续担当，负责把跑题线索接回来" width="480" height="480" loading="lazy">
+          <div class="person-body">
+            <h3>何知白</h3>
+            <p class="person-role">接续担当 · 第 3 位入座</p>
+            <p>声音设计与音乐制作出身，负责节目后期，也负责在录制时把话题从情绪区拉回可执行的层面。他说话慢，但常在最后两分钟补上一句让整期节目收住的话。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes" aria-labelledby="episodesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Episodes</p>
+        <h2 id="episodesTitle">往期精选与话题检索</h2>
+        <p>输入关键词可以即时筛选节目，也可以按话题标签浏览。喜欢或收藏的节目会在本页面保留当前状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="epSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="epSearch" type="search" placeholder="搜索职级、拖延、合租、失眠、预算…" aria-label="搜索节目主题">
+        </label>
+        <div class="tags" role="group" aria-label="话题标签筛选">
+          <button class="tag" type="button" data-tag="职场" aria-pressed="false">职场</button>
+          <button class="tag" type="button" data-tag="情绪" aria-pressed="false">情绪</button>
+          <button class="tag" type="button" data-tag="生活方式" aria-pressed="false">生活方式</button>
+          <button class="tag" type="button" data-tag="城市" aria-pressed="false">城市</button>
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        </div>
+      </div>
+
+      <div class="episode-grid" id="episodeGrid">
+        <article class="episode" data-tags="职场 情绪" data-title="那句这不是我的活，该怎么接 跨部门沟通 边界感">
+          <div class="episode-img">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=640&q=70" alt="第 268 期节目封面，会议室白板前的三人讨论与跨部门沟通场景" width="640" height="400" loading="lazy">
+            <span class="ep-badge">第 268 期</span>
+          </div>
+          <div class="episode-body">
+            <h3>那句“这不是我的活”，该怎么接</h3>
+            <p class="episode-meta"><span>职场</span><span>46 分钟</span><span>12 月 2 日</span></p>
+            <p>从一次真实的临时需求说起，聊跨部门沟通里如何表达边界而不撕破关系，以及“先接再谈”和“先谈再接”两种顺序各自的代价。</p>
+            <div class="episode-actions">
+              <button class="mini-btn like-btn" type="button" data-count="318" aria-pressed="false">👍 <span>318</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="https://example.com/ep/268">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="情绪 生活方式" data-title="拖延不是懒 启动成本 两分钟法则">
+          <div class="episode-img">
+            <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=640&q=70" alt="拖延与启动成本主题封面，桌面上的日程本和一杯水" width="640" height="400" loading="lazy">
+            <span class="ep-badge">第 265 期</span>
+          </div>
+          <div class="episode-body">
+            <h3>拖延不是懒，是启动成本太高</h3>
+            <p class="episode-meta"><span>情绪</span><span>42 分钟</span><span>11 月 25 日</span></p>
+            <p>三位主持人分别交出自己最常拖的那件事，并试着用两分钟法则重新拆解。苏苑坚持“先降低心理门槛，再谈自律”。</p>
+            <div class="episode-actions">
+              <button class="mini-btn like-btn" type="button" data-count="274" aria-pressed="false">👍 <span>274</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="https://example.com/ep/265">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="城市 生活方式" data-title="合租的第三条路 室友公约 公共区域">
+          <div class="episode-img">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=640&q=70" alt="城市合租生活主题封面，客厅沙发与落地窗的自然光线" width="640" height="400" loading="lazy">
+            <span class="ep-badge">第 262 期</span>
+          </div>
+          <div class="episode-body">
+            <h3>合租的第三条路：写一份室友公约</h3>
+            <p class="episode-meta"><span>城市</span><span>48 分钟</span><span>11 月 18 日</span></p>
+            <p>公共区域的卫生标准、深夜厨房的使用时段、访客停留的时长——把最容易吵架的三件事提前写清楚，是否就能减少摩擦？</p>
+            <div class="episode-actions">
+              <button class="mini-btn like-btn" type="button" data-count="196" aria-pressed="false">👍 <span>196</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="https://example.com/ep/262">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="情绪 职场" data-title="失眠的夜里 信息过载 睡前关机">
+          <div class="episode-img">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=640&q=70" alt="失眠与睡前信息过载主题封面，夜间的窗边灯光" width="640" height="400" loading="lazy">
+            <span class="ep-badge">第 259 期</span>
+          </div>
+          <div class="episode-body">
+            <h3>失眠的夜里，我们都在刷什么</h3>
+            <p class="episode-meta"><span>情绪</span><span>45 分钟</span><span>11 月 11 日</span></p>
+            <p>从睡前刷手机到凌晨三点的自我复盘，三位主持人聊了各自的关机仪式，也承认有些夜里就是睡不着，不必为此自责。</p>
+            <div class="episode-actions">
+              <button class="mini-btn like-btn" type="button" data-count="231" aria-pressed="false">👍 <span>231</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="https://example.com/ep/259">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="城市 职场" data-title="通勤一小时 地铁阅读 时间边角料">
+          <div class="episode-img">
+            <img src="https://images.unsplash.com/photo-1517400508447-f8dd518b86db?auto=format&fit=crop&w=640&q=70" alt="通勤与地铁阅读主题封面，站台上的列车与通勤人群" width="640" height="400" loading="lazy">
+            <span class="ep-badge">第 255 期</span>
+          </div>
+          <div class="episode-body">
+            <h3>通勤一小时，算不算自己的时间</h3>
+            <p class="episode-meta"><span>城市</span><span>44 分钟</span><span>11 月 4 日</span></p>
+            <p>地铁上读书、听节目还是放空，三位主持人给出了截然不同的答案。节目最后留下一个小实验：连续五天记录通勤时段的真实感受。</p>
+            <div class="episode-actions">
+              <button class="mini-btn like-btn" type="button" data-count="168" aria-pressed="false">👍 <span>168</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="https://example.com/ep/255">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="episode" data-tags="生活方式 情绪" data-title="搭子社交 低负担关系 城市青年">
+          <div class="episode-img">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=640&q=70" alt="搭子社交主题封面，咖啡馆里并排而坐的两位朋友" width="640" height="400" loading="lazy">
+            <span class="ep-badge">第 251 期</span>
+          </div>
+          <div class="episode-body">
+            <h3>搭子社交：一种低负担的关系解法</h3>
+            <p class="episode-meta"><span>生活方式</span><span>43 分钟</span><span>10 月 28 日</span></p>
+            <p>饭搭子、健身搭子、旅行搭子，这些不进入彼此核心生活的关系，是缓解孤独的有效方式，还是另一种回避？三人行没有给出统一结论。</p>
+            <div class="episode-actions">
+              <button class="mini-btn like-btn" type="button" data-count="389" aria-pressed="false">👍 <span>389</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="https://example.com/ep/251">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState">没有找到匹配的节目，换一个关键词试试，例如“合租”“失眠”或“通勤”。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="schedule-layout">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">Schedule</p>
+            <h2 id="scheduleTitle">本周播出安排与录制计划</h2>
+            <p>夹心饼干h三人行固定每周二、周五更新正片，周四开放听众语音留言，周末安排一次城市录音棚开放日。</p>
+          </div>
+          <ul class="slot-list">
+            <li class="slot">
+              <div><time datetime="2026-12-08T20:00">周二 20:00</time><small>正片上线</small></div>
+              <div>
+                <h3>第 269 期 · 年终述职要不要谈加薪</h3>
+                <p>职场向对谈，讨论述职材料的取舍、加薪谈判断时机与表达顺序，节目长度约 44 分钟。</p>
+              </div>
+            </li>
+            <li class="slot">
+              <div><time datetime="2026-12-10T19:30">周四 19:30</time><small>听众留言</small></div>
+              <div>
+                <h3>语音留言征集：最想重来的一次会议</h3>
+                <p>欢迎把 30 秒以内的语音留言发到节目邮箱，入选片段会在第 270 期节目中播放并由三人现场回应。</p>
+              </div>
+            </li>
+            <li class="slot">
+              <div><time datetime="2026-12-11T20:00">周五 20:00</time><small>正片上线</small></div>
+              <div>
+                <h3>第 270 期 · 一年里哪些钱花得最值</h3>
+                <p>三位主持人各自公开一份年度支出清单，从一笔“看起来不值”的消费聊到如何判断付费是否换来了时间。</p>
+              </div>
+            </li>
+            <li class="slot">
+              <div><time datetime="2026-12-12T14:00">周六 14:00</time><small>线下开放日</small></div>
+              <div>
+                <h3>录音棚开放日 · 三人行现场录制</h3>
+                <p>开放 20 个听众席位，现场旁听一整期节目的录制流程，包含录制后的 20 分钟自由交流。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <aside class="side-note" aria-label="收听方式提示">
+          <h3>怎么听夹心饼干h三人行</h3>
+          <p>节目在音频平台、网页与视频号同步更新，片尾曲与配乐由何知白独立制作，可用于个人非商业场景。</p>
+          <ul>
+            <li>正片 45 分钟左右，建议用 1.25 倍速试听</li>
+            <li>每期附 3 条“可以今晚就做”的小动作</li>
+            <li>听众留言入选后会收到录制提纲，可匿名播出</li>
+            <li>节目片尾固定留 30 秒，回到当天的一个细节</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="faq-layout">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faqTitle">听众常问的几件事</h2>
+            <p>点击问题即可展开回答。如果这里没有你关心的内容，欢迎在订阅表单里留下你的问题。</p>
+          </div>
+          <ul class="faq-list">
+            <li class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">夹心饼干h三人行的节目形式和时长是怎样的？<span class="plus" aria-hidden="true">＋</span></button>
+              <div class="faq-a">节目以三人圆桌对谈为主，常规正片长度在 40 到 50 分钟之间，每周更新两期。其中约 8 分钟用于回应听众语音留言，另外每期最后会由主持人口头总结三条可执行的小建议。</div>
+            </li>
+            <li class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">三位主持人是长期固定搭档吗？<span class="plus" aria-hidden="true">＋</span></button>
+              <div class="faq-a">是的，林见山、苏苑、何知白三位自第 26 期起固定搭档，至今没有更换。我们保留“三人行”的命名，正是因为三个人的分工——提问、反驳、接续——已经形成稳定节奏。</div>
+            </li>
+            <li class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">我可以用自己的故事投稿吗？<span class="plus" aria-hidden="true">＋</span></button>
+              <div class="faq-a">可以。把你真实经历写成 300 字以内的文字或 30 秒以内的语音，发送到节目邮箱即可。若被选入节目，我们会在录制前与你确认细节，并支持匿名播出。</div>
+            </li>
+            <li class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">节目会涉及广告或商业合作吗？<span class="plus" aria-hidden="true">＋</span></button>
+              <div class="faq-a">会有少量品牌合作，但合作内容单独口播并明确标注，不影响正片话题选择。目前节目未接受任何理财、借贷类合作。</div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">Listeners</p>
+            <h2>听众这样评价三人行</h2>
+          </div>
+          <article class="review-card">
+            <p>“通勤路上整期听完，讲到跨部门那句‘先接再谈’的时候，我在地铁上把自己逗笑了，因为上周刚这么干过。很实用，也不说教。”</p>
+            <footer>—— 听众 @南风，第 268 期</footer>
+          </article>
+          <article class="review-card">
+            <p>“苏苑姐唱反调的时候我以为她要抬杠，结果最后十分钟把逻辑补回来，我第一次觉得被反驳也是一件舒服的事。”</p>
+            <footer>—— 听众 @小林不看剧，第 265 期</footer>
+          </article>
+          <article class="review-card">
+            <p>“搭子社交那期我听了两遍。三个人没有互相说服，只是各自把自己那一面说清楚，这种不急着给答案的感觉很难得。”</p>
+            <footer>—— 听众 @在等地铁，第 251 期</footer>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="contactTitle">订阅新节目提醒与话题征集</h2>
+          <p>留下你的邮箱与最想让三人行聊的那个问题。每期上线前，我们会把节目要点和本期话题整理成一封短邮件发给你，不做其它推送。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <label for="mail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="mail" type="email" placeholder="你的邮箱地址" required>
+            <label for="topic" style="position:absolute;left:-9999px">想聊的话题</label>
+            <input id="topic" type="text" placeholder="想聊的话题（选填）">
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>夹心饼干h三人行</h3>
+        <p>由林见山、苏苑、何知白共同主持的中文谈话音频节目。三层结构，三个立场，一场对谈。每周二、周五更新。</p>
+      </div>
+      <div>
+        <h3>节目导航</h3>
+        <ul>
+          <li><a href="#about">节目介绍</a></li>
+          <li><a href="#hosts">三位主持人</a></li>
+          <li><a href="#episodes">往期精选</a></li>
+          <li><a href="#schedule">播出时间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>听众服务</h3>
+        <ul>
+          <li><a href="#faq">听众问答</a></li>
+          <li><a href="#contact">订阅提醒</a></li>
+          <li><a href="#episodes">话题检索</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系节目组</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>投稿：voice@example.com</li>
+          <li>合作：仅限明确标注的内容</li>
+          <li>更新日：每周二、周五</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夹心饼干h三人行 · 保留所有权利</span>
+      <span>本页内容为节目与听众交流说明，节目音频仅用于个人收听。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('epSearch');
+  var grid = document.getElementById('episodeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.episode'));
+  var emptyState = document.getElementById('emptyState');
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagButtons.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var num = likeBtn.querySelector('span');
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        num.textContent = base;
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        num.textContent = base + 1;
+        showToast('已为这期节目点赞');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入我的收听清单');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = copyBtn.getAttribute('data-url') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('节目链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('mail').value.trim();
+    var topic = document.getElementById('topic').value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail);
+    if(!valid){
+      formMsg.style.color = '#c0501f';
+      formMsg.textContent = '请填写一个有效的邮箱地址，例如 name@example.com。';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = topic
+      ? '订阅已记录：我们会在下期上线前把“' + topic + '”相关内容一并整理发给你。'
+      : '订阅已记录，新节目上线前会发一封短邮件提醒你。';
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
